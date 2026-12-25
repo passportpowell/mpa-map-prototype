@@ -1,0 +1,1882 @@
+{
+ "version": 1,
+ "wms": "https://mpa-ows.jncc.gov.uk/geoserver/mpa_mapper/wms",
+ "guidance": "Shows the boundaries of every UK Marine Protected Area. Maps of protected habitats, species and geology cover offshore sites only, so a blank area does not mean a feature is absent.",
+ "groups": [
+  {
+   "title": "Marine Protected Areas",
+   "layers": [
+    {
+     "id": "mnr",
+     "title": "Isle of Man Marine Nature Reserves",
+     "description": "Marine Nature Reserves designated by the Isle of Man Government in the waters around the Isle of Man",
+     "metadata": "https://hub.jncc.gov.uk/assets/2efb6bbf-ed6c-4fa3-9e37-3181e12818f0",
+     "download": null,
+     "visible": true,
+     "opacity": 1,
+     "extent": [
+      -4.8814,
+      48.914,
+      -1.8885,
+      54.4938
+     ],
+     "siteSources": [],
+     "keyLayer": "mnr",
+     "keyMatched": false,
+     "filters": []
+    },
+    {
+     "id": "jersey_mpa",
+     "title": "Jersey Marine Protected Areas",
+     "description": "Marine Protected Areas designated by the Jersey Government in the waters around Jersey",
+     "metadata": "https://hub.jncc.gov.uk/assets/80e679ed-28b6-4b86-9552-5a7fe2519827",
+     "download": null,
+     "visible": true,
+     "opacity": 0.5,
+     "extent": [
+      -2.2496,
+      48.9433,
+      -1.9033,
+      49.3033
+     ],
+     "siteSources": [],
+     "keyLayer": "jersey_mpa",
+     "keyMatched": false,
+     "filters": []
+    },
+    {
+     "id": "oecm",
+     "title": "Other Effective Area-Based Conservation Measures",
+     "description": "These areas are designed for purposes other than marine nature conservation e.g. fisheries management areas. They contribute to the MPA network where they afford protection to Priority Marine Features (PMFs)",
+     "metadata": "https://spatialdata.gov.scot/geonetwork/srv/eng/catalog.search#/metadata/Marine_Scotland_FishDAC_1306",
+     "download": "https://spatialdata.gov.scot/geonetwork/srv/eng/catalog.search#/metadata/Marine_Scotland_FishDAC_1306",
+     "visible": false,
+     "opacity": 1,
+     "extent": [
+      -17.8333,
+      55.5,
+      -1,
+      60
+     ],
+     "siteSources": [],
+     "keyLayer": "oecm",
+     "keyMatched": false,
+     "filters": []
+    },
+    {
+     "id": "spa_mc_full",
+     "title": "Special Protection Areas with marine components",
+     "description": "Special Protection Areas (SPAs) with \"marine components\" protect qualifying Annex I species or regularly occurring migratory species that are dependent on the marine environment for all or part of their lifecycle, where these species are found in association with intertidal or subtidal habitats within the site. SPAs with marine components are a subset of the UK's full suite of SPAs.",
+     "metadata": "https://hub.jncc.gov.uk/assets/07078ed3-496d-432b-974e-1754b47536c7",
+     "download": "https://hub.jncc.gov.uk/assets/07078ed3-496d-432b-974e-1754b47536c7",
+     "visible": true,
+     "opacity": 1,
+     "extent": [
+      -9.0907,
+      49.8542,
+      2.3033,
+      60.8791
+     ],
+     "siteSources": [],
+     "keyLayer": "spa_mc_full",
+     "keyMatched": true,
+     "filters": [
+      {
+       "attribute": "species",
+       "label": "Protected species",
+       "match": "view-parameter",
+       "options": [
+        {
+         "label": "Arctic skua-reproducing",
+         "value": "SPA_1"
+        },
+        {
+         "label": "Arctic tern-reproducing",
+         "value": "SPA_2"
+        },
+        {
+         "label": "Atlantic puffin-reproducing",
+         "value": "SPA_3"
+        },
+        {
+         "label": "Bar-tailed godwit-wintering",
+         "value": "SPA_4"
+        },
+        {
+         "label": "Black (common) scoter-wintering",
+         "value": "SPA_5"
+        },
+        {
+         "label": "Black-headed gull-reproducing",
+         "value": "SPA_6"
+        },
+        {
+         "label": "Black-headed gull-wintering",
+         "value": "SPA_7"
+        },
+        {
+         "label": "Black-legged kittiwake-reproducing",
+         "value": "SPA_8"
+        },
+        {
+         "label": "Black-legged kittiwake-wintering",
+         "value": "SPA_9"
+        },
+        {
+         "label": "Black-tailed godwit-concentration",
+         "value": "SPA_10"
+        },
+        {
+         "label": "Black-tailed godwit-wintering",
+         "value": "SPA_11"
+        },
+        {
+         "label": "Black-throated diver-wintering",
+         "value": "SPA_12"
+        },
+        {
+         "label": "Common eider-wintering",
+         "value": "SPA_13"
+        },
+        {
+         "label": "Common goldeneye-wintering",
+         "value": "SPA_14"
+        },
+        {
+         "label": "Common greenshank-concentration",
+         "value": "SPA_15"
+        },
+        {
+         "label": "Common greenshank-wintering",
+         "value": "SPA_16"
+        },
+        {
+         "label": "Common guillemot-reproducing",
+         "value": "SPA_17"
+        },
+        {
+         "label": "Common guillemot-wintering",
+         "value": "SPA_18"
+        },
+        {
+         "label": "Common gull-wintering",
+         "value": "SPA_19"
+        },
+        {
+         "label": "Common redshank-concentration",
+         "value": "SPA_20"
+        },
+        {
+         "label": "Common redshank-reproducing",
+         "value": "SPA_21"
+        },
+        {
+         "label": "Common redshank-wintering",
+         "value": "SPA_22"
+        },
+        {
+         "label": "Common shelduck-concentration",
+         "value": "SPA_23"
+        },
+        {
+         "label": "Common shelduck-wintering",
+         "value": "SPA_24"
+        },
+        {
+         "label": "Common tern-concentration",
+         "value": "SPA_25"
+        },
+        {
+         "label": "Common tern-reproducing",
+         "value": "SPA_26"
+        },
+        {
+         "label": "Dark-bellied brent goose-wintering",
+         "value": "SPA_27"
+        },
+        {
+         "label": "Dunlin-concentration",
+         "value": "SPA_28"
+        },
+        {
+         "label": "Dunlin-reproducing",
+         "value": "SPA_29"
+        },
+        {
+         "label": "Dunlin-wintering",
+         "value": "SPA_30"
+        },
+        {
+         "label": "Eurasian curlew-concentration",
+         "value": "SPA_31"
+        },
+        {
+         "label": "Eurasian curlew-wintering",
+         "value": "SPA_32"
+        },
+        {
+         "label": "Eurasian marsh harrier-reproducing",
+         "value": "SPA_33"
+        },
+        {
+         "label": "Eurasian oystercatcher-concentration",
+         "value": "SPA_34"
+        },
+        {
+         "label": "Eurasian oystercatcher-reproducing",
+         "value": "SPA_35"
+        },
+        {
+         "label": "Eurasian oystercatcher-wintering",
+         "value": "SPA_36"
+        },
+        {
+         "label": "Eurasian spoonbill-wintering",
+         "value": "SPA_37"
+        },
+        {
+         "label": "Eurasian teal-reproducing",
+         "value": "SPA_38"
+        },
+        {
+         "label": "Eurasian teal-wintering",
+         "value": "SPA_39"
+        },
+        {
+         "label": "Eurasian wigeon-wintering",
+         "value": "SPA_40"
+        },
+        {
+         "label": "European golden plover-concentration",
+         "value": "SPA_41"
+        },
+        {
+         "label": "European golden plover-wintering",
+         "value": "SPA_42"
+        },
+        {
+         "label": "European shag-reproducing",
+         "value": "SPA_43"
+        },
+        {
+         "label": "European shag-wintering",
+         "value": "SPA_44"
+        },
+        {
+         "label": "European storm-petrel-reproducing",
+         "value": "SPA_45"
+        },
+        {
+         "label": "Gadwall-reproducing",
+         "value": "SPA_46"
+        },
+        {
+         "label": "Gadwall-wintering",
+         "value": "SPA_47"
+        },
+        {
+         "label": "Goosander-wintering",
+         "value": "SPA_48"
+        },
+        {
+         "label": "Great black-backed gull-reproducing",
+         "value": "SPA_49"
+        },
+        {
+         "label": "Great cormorant-reproducing",
+         "value": "SPA_50"
+        },
+        {
+         "label": "Great cormorant-wintering",
+         "value": "SPA_51"
+        },
+        {
+         "label": "Great crested grebe-wintering",
+         "value": "SPA_52"
+        },
+        {
+         "label": "Great skua-reproducing",
+         "value": "SPA_53"
+        },
+        {
+         "label": "Great skua-wintering",
+         "value": "SPA_54"
+        },
+        {
+         "label": "Greater scaup-wintering",
+         "value": "SPA_55"
+        },
+        {
+         "label": "Greater white-fronted goose-wintering",
+         "value": "SPA_56"
+        },
+        {
+         "label": "Great-northern diver-wintering",
+         "value": "SPA_57"
+        },
+        {
+         "label": "Greenland white-fronted goose-wintering",
+         "value": "SPA_58"
+        },
+        {
+         "label": "Grey plover-concentration",
+         "value": "SPA_59"
+        },
+        {
+         "label": "Grey plover-wintering",
+         "value": "SPA_60"
+        },
+        {
+         "label": "Greylag goose-wintering",
+         "value": "SPA_61"
+        },
+        {
+         "label": "Hen harrier-wintering",
+         "value": "SPA_62"
+        },
+        {
+         "label": "Herring gull-reproducing",
+         "value": "SPA_63"
+        },
+        {
+         "label": "Herring gull-wintering",
+         "value": "SPA_64"
+        },
+        {
+         "label": "Lesser black-backed gull-concentration",
+         "value": "SPA_65"
+        },
+        {
+         "label": "Lesser black-backed gull-reproducing",
+         "value": "SPA_66"
+        },
+        {
+         "label": "Light-bellied brent goose-wintering",
+         "value": "SPA_67"
+        },
+        {
+         "label": "Little egret-concentration",
+         "value": "SPA_68"
+        },
+        {
+         "label": "Little egret-wintering",
+         "value": "SPA_69"
+        },
+        {
+         "label": "Little gull-concentration",
+         "value": "SPA_70"
+        },
+        {
+         "label": "Little gull-wintering",
+         "value": "SPA_71"
+        },
+        {
+         "label": "Little tern-reproducing",
+         "value": "SPA_72"
+        },
+        {
+         "label": "Long-tailed duck-wintering",
+         "value": "SPA_73"
+        },
+        {
+         "label": "Mallard-wintering",
+         "value": "SPA_74"
+        },
+        {
+         "label": "Manx shearwater-reproducing",
+         "value": "SPA_75"
+        },
+        {
+         "label": "Mediterranean gull-reproducing",
+         "value": "SPA_76"
+        },
+        {
+         "label": "Mediterranean gull-wintering",
+         "value": "SPA_77"
+        },
+        {
+         "label": "Merlin-wintering",
+         "value": "SPA_78"
+        },
+        {
+         "label": "Northern fulmar-reproducing",
+         "value": "SPA_79"
+        },
+        {
+         "label": "Northern fulmar-wintering",
+         "value": "SPA_80"
+        },
+        {
+         "label": "Northern gannet-reproducing",
+         "value": "SPA_81"
+        },
+        {
+         "label": "Northern lapwing-wintering",
+         "value": "SPA_82"
+        },
+        {
+         "label": "Northern pintail-concentration",
+         "value": "SPA_83"
+        },
+        {
+         "label": "Northern pintail-wintering",
+         "value": "SPA_84"
+        },
+        {
+         "label": "Northern shoveler-reproducing",
+         "value": "SPA_85"
+        },
+        {
+         "label": "Northern shoveler-wintering",
+         "value": "SPA_86"
+        },
+        {
+         "label": "Pied avocet-reproducing",
+         "value": "SPA_87"
+        },
+        {
+         "label": "Pied avocet-wintering",
+         "value": "SPA_88"
+        },
+        {
+         "label": "Pink-footed goose-concentration",
+         "value": "SPA_89"
+        },
+        {
+         "label": "Pink-footed goose-wintering",
+         "value": "SPA_90"
+        },
+        {
+         "label": "Purple sandpiper-wintering",
+         "value": "SPA_91"
+        },
+        {
+         "label": "Razorbill-reproducing",
+         "value": "SPA_92"
+        },
+        {
+         "label": "Razorbill-wintering",
+         "value": "SPA_93"
+        },
+        {
+         "label": "Red knot-concentration",
+         "value": "SPA_94"
+        },
+        {
+         "label": "Red knot-wintering",
+         "value": "SPA_95"
+        },
+        {
+         "label": "Red-breasted merganser-wintering",
+         "value": "SPA_96"
+        },
+        {
+         "label": "Red-throated diver-reproducing",
+         "value": "SPA_97"
+        },
+        {
+         "label": "Red-throated diver-wintering",
+         "value": "SPA_98"
+        },
+        {
+         "label": "Ringed plover-concentration",
+         "value": "SPA_99"
+        },
+        {
+         "label": "Ringed plover-reproducing",
+         "value": "SPA_100"
+        },
+        {
+         "label": "Ringed plover-wintering",
+         "value": "SPA_101"
+        },
+        {
+         "label": "Roseate tern-reproducing",
+         "value": "SPA_102"
+        },
+        {
+         "label": "Ruddy turnstone-concentration",
+         "value": "SPA_103"
+        },
+        {
+         "label": "Ruddy turnstone-wintering",
+         "value": "SPA_104"
+        },
+        {
+         "label": "Ruff-concentration",
+         "value": "SPA_105"
+        },
+        {
+         "label": "Ruff-reproducing",
+         "value": "SPA_106"
+        },
+        {
+         "label": "Ruff-wintering",
+         "value": "SPA_107"
+        },
+        {
+         "label": "Sanderling-concentration",
+         "value": "SPA_108"
+        },
+        {
+         "label": "Sanderling-wintering",
+         "value": "SPA_109"
+        },
+        {
+         "label": "Sandwich tern-concentration",
+         "value": "SPA_110"
+        },
+        {
+         "label": "Sandwich tern-reproducing",
+         "value": "SPA_111"
+        },
+        {
+         "label": "Seabird assemblage",
+         "value": "SPA_112"
+        },
+        {
+         "label": "Slavonian grebe-wintering",
+         "value": "SPA_113"
+        },
+        {
+         "label": "Velvet scoter-wintering",
+         "value": "SPA_114"
+        },
+        {
+         "label": "Waterbird assemblage",
+         "value": "SPA_115"
+        },
+        {
+         "label": "Whimbrel-concentration",
+         "value": "SPA_116"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "sac_mc_full",
+     "title": "Special Areas of Conservation with marine components",
+     "description": "Special Areas of Conservation (SACs) with \"marine components\" protect Annex I habitat and/or Annex II species interest features that are associated with the marine environment. SACs with marine components are a subset of the UK's full suite of SACs.",
+     "metadata": "https://hub.jncc.gov.uk/assets/598a60db-9323-4781-b5a8-dcf0ca3b29f9",
+     "download": "https://hub.jncc.gov.uk/assets/598a60db-9323-4781-b5a8-dcf0ca3b29f9",
+     "visible": true,
+     "opacity": 1,
+     "extent": [
+      -19.25,
+      49.8491,
+      3.2499,
+      60.8082
+     ],
+     "siteSources": [],
+     "keyLayer": "sac_mc_full",
+     "keyMatched": true,
+     "filters": [
+      {
+       "attribute": "habitat",
+       "label": "Protected habitat",
+       "match": "contains",
+       "options": [
+        "Annual vegetation of drift lines",
+        "Atlantic salt meadows (Glauco-Puccinellietalia maritimae)",
+        "Coastal lagoons",
+        "Estuaries",
+        "EstuariesMudflats and sandflats not covered by seawater at low tide",
+        "Large shallow inlets and bays",
+        "Mediterranean and thermo-Atlantic halophilous scrubs (Sarcocornetea fruticosi)",
+        "Mudflats and sandflats not covered by seawater at low tide",
+        "Reefs",
+        "Salicornia and other annuals colonising mud and sand",
+        "Sandbanks which are slightly covered by sea",
+        "Sandbanks which are slightly covered by sea water all the time",
+        "Spartina swards (Spartinion maritimae)",
+        "Submarine structures made by leaking gases",
+        "Submerged or partially submerged sea caves"
+       ]
+      },
+      {
+       "attribute": "species",
+       "label": "Protected species",
+       "match": "contains",
+       "options": [
+        "Allis shad",
+        "Bottlenose dolphin",
+        "Common seal",
+        "Grey seal",
+        "Harbour porpoise",
+        "Otter",
+        "River lamprey",
+        "Sea lamprey",
+        "Twaite shad"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ncmpa_full",
+     "title": "Scottish Marine Protected Areas",
+     "description": "Scottish MPAs are designated in Scottish waters as part of a range of measures to manage and protect Scotland’s seas for current and future generations",
+     "metadata": "https://hub.jncc.gov.uk/assets/6a218344-4eb4-46a3-ae0f-e5d266f1dbae",
+     "download": "https://opendata.nature.scot/datasets/marine-protected-areas/explore",
+     "visible": true,
+     "opacity": 1,
+     "extent": [
+      -16.648,
+      55,
+      1.8479,
+      63.8871
+     ],
+     "siteSources": [],
+     "keyLayer": "ncmpa_full",
+     "keyMatched": true,
+     "filters": [
+      {
+       "attribute": "habitat",
+       "label": "Protected habitat",
+       "match": "contains",
+       "options": [
+        "Burrowed mud",
+        "Circalittoral and offshore sand and coarse sediment communities",
+        "Circalittoral muddy sand communities",
+        "Circalittoral sand and coarse sediment communities",
+        "Circalittoral sand and mud communities",
+        "Circalittoral sands and mixed sediment communities",
+        "Cold-water coral reefs (including Lophelia pertusa reefs)",
+        "Continental slope",
+        "Coral gardens",
+        "Deep sea sponge aggregations",
+        "Flame shell beds",
+        "Fronts",
+        "Horse mussel beds",
+        "Kelp and seaweed communities on sublittoral sediment",
+        "Maerl beds",
+        "Maerl Beds",
+        "Maerl or coarse shell gravel with burrowing sea cucumbers",
+        "Native oysters",
+        "Northern sea fan and sponge communities",
+        "Offshore deep sea muds",
+        "Offshore subtidal sands and gravels",
+        "Seagrass beds",
+        "Seamount communities",
+        "Seamounts",
+        "Serpulid aggregations",
+        "Shallow tide-swept coarse sands with burrowing bivalves",
+        "Shelf banks and mounds",
+        "Shelf deeps",
+        "Sublittoral mud and mixed sediment communities",
+        "Sublittoral mud and specific mixed sediment communities"
+       ]
+      },
+      {
+       "attribute": "species",
+       "label": "Protected species",
+       "match": "contains",
+       "options": [
+        "Basking shark",
+        "Black guillemot",
+        "Blue ling",
+        "Common skate",
+        "Fan mussel",
+        "Flapper skate",
+        "Gulper shark",
+        "Leafscale gulper shark",
+        "Minke whale",
+        "Northern feather star",
+        "Ocean quahog",
+        "Orange roughy",
+        "Portuguese dogfish",
+        "Risso's dolphin",
+        "Roundnose grenadier",
+        "Sandeels",
+        "White cluster anemone"
+       ]
+      },
+      {
+       "attribute": "geology",
+       "label": "Protected geology",
+       "match": "contains",
+       "options": [
+        "Cenozoic Structures of the Atlantic Margin: Anton Dohrn Seamount",
+        "Cenozoic Structures of the Atlantic Margin: Continental slope",
+        "Cenozoic Structures of the Atlantic Margin: Hebrides Terrace Seamount",
+        "Cenozoic Structures of the Atlantic Margin: Mud diapirs",
+        "Cenozoic Structures of the Atlantic Margin: Rosemary Bank Seamount",
+        "Cliff",
+        "Large bank (Palaeogene igneous centre)",
+        "Marine Geomorphology of the Scottish Deep Ocean Seabed: Bioherm reefs",
+        "Marine Geomorphology of the Scottish Deep Ocean Seabed: Contourite sand/silt",
+        "Marine Geomorphology of the Scottish Deep Ocean Seabed: Erosional scour field",
+        "Marine Geomorphology of the Scottish Deep Ocean Seabed: Polygonal faults",
+        "Marine Geomorphology of the Scottish Deep Ocean Seabed: Sand wave fields",
+        "Marine Geomorphology of the Scottish Deep Ocean Seabed: Scour moat",
+        "Marine Geomorphology of the Scottish Deep Ocean Seabed: Sediment drifts",
+        "Marine Geomorphology of the Scottish Deep Ocean Seabed: Sediment wave fields",
+        "Marine Geomorphology of the Scottish Deep Ocean Seabed: Small scale ridges",
+        "Marine Geomorphology of the Scottish Shelf Seabed",
+        "Marine Geomorphology of the Scottish Shelf Seabed: Banks of unknown substrate",
+        "Marine Geomorphology of the Scottish Shelf Seabed: Inner Hebrides Carbonate Production Area",
+        "Marine Geomorphology of the Scottish Shelf Seabed: Longitudinal bedform field",
+        "Marine Geomorphology of the Scottish Shelf Seabed: Sand banks",
+        "Marine Geomorphology of the Scottish Shelf Seabed: Sand ribbon fields",
+        "Marine Geomorphology of the Scottish Shelf Seabed: Sand wave fields",
+        "Marine Geomorphology of the Scottish Shelf Seabed: Sediment wave fields",
+        "Parasitic cones",
+        "Quaternary of Scotland",
+        "Quaternary of Scotland: Continental slope channels",
+        "Quaternary of Scotland: Drumlinoid forms",
+        "Quaternary of Scotland: Glacial lineations",
+        "Quaternary of Scotland: Glaciated channels/troughs",
+        "Quaternary of Scotland: Ice-distal and glacimarine facies",
+        "Quaternary of Scotland: Ice-proximal and ice-contact facies",
+        "Quaternary of Scotland: Iceberg ploughmark fields",
+        "Quaternary of Scotland: Landscape of areal glacial scour",
+        "Quaternary of Scotland: Megascale glacial lineations",
+        "Quaternary of Scotland: Meltwater channels",
+        "Quaternary of Scotland: Moraines",
+        "Quaternary of Scotland: Prograding wedges",
+        "Quaternary of Scotland: Streamlined bedforms",
+        "Quaternary of Scotland: Streamlined bedrock",
+        "Quaternary of Scotland: Sub-glacial tills",
+        "Quaternary of Scotland: Sub-glacial tunnel valleys",
+        "Seabed Fluid and Gas Seep: Pockmarks",
+        "Submarine Mass Movement: Continental slope turbidite canyons",
+        "Submarine Mass Movement: Slide deposits",
+        "Submarine Mass Movement: Slide scars",
+        "Turbidite accumulation"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "mcz",
+     "title": "Marine Conservation Zones",
+     "description": "Marine Conservation Zones are MPAs designated in English, Northern Irish and Welsh waters under the Marine and Coastal Access Act 2009 and The Marine Act (Northern Ireland) 2013",
+     "metadata": "https://hub.jncc.gov.uk/assets/e72853f4-08b9-4fc6-b677-e3476fdd786c",
+     "download": "https://hub.jncc.gov.uk/assets/e72853f4-08b9-4fc6-b677-e3476fdd786c",
+     "visible": true,
+     "opacity": 1,
+     "extent": [
+      -9.8001,
+      48.1667,
+      2.8948,
+      56.6108
+     ],
+     "siteSources": [],
+     "keyLayer": "mcz",
+     "keyMatched": true,
+     "filters": [
+      {
+       "attribute": "habitat",
+       "label": "Protected habitat",
+       "match": "contains",
+       "options": [
+        "Blue mussel (Mytilus edulis) beds",
+        "Coastal saltmarshes and saline reedbeds",
+        "Cold-water coral reefs",
+        "Coral gardens",
+        "Deep-sea bed",
+        "Estuarine rocky habitats",
+        "Fragile sponge and anthozoan communities on subtidal rocky habitats",
+        "High energy circalittoral rock",
+        "High energy infralittoral rock",
+        "High energy intertidal rock",
+        "Honeycomb worm (Sabellaria alveolata) reefs",
+        "Infralittoral muddy sand",
+        "Infralittoral sandy mud",
+        "Intertidal biogenic reefs",
+        "Intertidal coarse sediment",
+        "Intertidal mixed sediments",
+        "Intertidal mud",
+        "Intertidal sand and muddy sand",
+        "Intertidal underboulder communities",
+        "Littoral chalk communities",
+        "Low energy infralittoral rock",
+        "Low energy infralittoral rock and thin sandy sediment",
+        "Low energy intertidal rock",
+        "Maerl beds",
+        "Moderate energy circalittoral rock",
+        "Moderate energy infralittoral rock",
+        "Moderate energy infralittoral rock and thin mixed sediments",
+        "Moderate energy intertidal rock",
+        "Native oyster (Ostrea edulis) beds",
+        "Peat and clay exposures",
+        "Ross worm (Sabellaria spinulosa) reefs",
+        "Sea-pen and burrowing megafauna communities",
+        "Seagrass beds",
+        "Sheltered muddy gravels",
+        "Subtidal (sublittoral) mud: Philine aperta and Virgularia mirabilis in soft stable infralittoral mud",
+        "Subtidal (sublittoral) sand",
+        "Subtidal biogenic reefs",
+        "Subtidal chalk",
+        "Subtidal coarse sediment",
+        "Subtidal coarse sediment and subtidal mixed sediments mosaic",
+        "Subtidal macrophyte-dominated sediment",
+        "Subtidal mixed sediments",
+        "Subtidal mud",
+        "Subtidal sand"
+       ]
+      },
+      {
+       "attribute": "species",
+       "label": "Protected species",
+       "match": "contains",
+       "options": [
+        "Arctica islandica",
+        "Black guillemot",
+        "Black seabream",
+        "Common eider",
+        "Couch's goby",
+        "Defolin`s lagoon snail",
+        "Fan mussel",
+        "Giant goby",
+        "Kaleidoscope jellyfish",
+        "Lagoon sand shrimp",
+        "Long-snouted seahorse",
+        "Native oyster",
+        "Ocean quahog",
+        "Peacock's tail",
+        "Pink sea-fan",
+        "Razorbill",
+        "Sea-fan anemone",
+        "Short-snouted seahorse",
+        "Smelt",
+        "Spiny lobster",
+        "St John's jellyfish",
+        "Stalked jellyfish",
+        "Stalked jellyfish spp",
+        "Tentacled lagoon-worm"
+       ]
+      },
+      {
+       "attribute": "geology",
+       "label": "Protected geology",
+       "match": "contains",
+       "options": [
+        "Bouldnor Cliff geological feature",
+        "Bracklesham Bay",
+        "Celtic Sea Relict Sandbanks",
+        "Clacton Cliffs and Foreshore",
+        "English Channel Outburst Flood Features (Quaternary fluvio-glacial erosion features)",
+        "Features indicating past change in relative sea level",
+        "Folkestone Warren (Gault Formation)",
+        "Haig Fras rock complex",
+        "North Norfolk Coast assemblage of subtidal sediment features and habitats",
+        "North Sea glacial tunnel valleys",
+        "North Sea glacial tunnel valleys: Swallow Hole",
+        "Portland Deep",
+        "Spurn Head (subtidal) and \"the Binks\""
+       ]
+      }
+     ]
+    },
+    {
+     "id": "hpmas",
+     "title": "Highly Protected Marine Areas",
+     "description": "Highly Protected Marine Areas in UK waters are designated to protect the whole marine system within the site. It is anticipated that extractive, destructive and depositional activities will be prohibited in these sites, once management measures are in place",
+     "metadata": "https://hub.jncc.gov.uk/assets/32411d91-e2fd-49ce-9a87-ef489648fe85",
+     "download": "https://naturalengland-defra.opendata.arcgis.com/datasets/marine-conservation-zones-england/explore",
+     "visible": true,
+     "opacity": 1,
+     "extent": [
+      -3.5502,
+      50.1238,
+      -0.4161,
+      55.8733
+     ],
+     "siteSources": [],
+     "keyLayer": "hpmas",
+     "keyMatched": true,
+     "filters": []
+    }
+   ]
+  },
+  {
+   "title": "Species protected offshore",
+   "layers": [
+    {
+     "id": "prot_mollusc_points",
+     "title": "Molluscs",
+     "description": "Point records of mollusc species protected in offshore Marine Conservation Zones and Scottish MPAs",
+     "metadata": "https://hub.jncc.gov.uk/assets/9ef9cf92-1ce3-4850-8561-3ed1b0d280ac",
+     "download": null,
+     "visible": false,
+     "opacity": 1,
+     "extent": [
+      -9.3883,
+      48.87,
+      2.3847,
+      58.1703
+     ],
+     "siteSources": [
+      {
+       "layer": "prot_mollusc_points",
+       "field": "site_name"
+      }
+     ],
+     "keyLayer": "survey_mollusc_point",
+     "keyMatched": false,
+     "filters": []
+    },
+    {
+     "id": "prot_oabm_fish_poly",
+     "title": "Fish - polygon",
+     "description": "Polygon records of fish protected in offshore MPAs and Other Effective Area-Based Conservation Measures",
+     "metadata": "https://hub.jncc.gov.uk/assets/b24b838a-43cb-4b84-a384-49ef43419c63",
+     "download": null,
+     "visible": false,
+     "opacity": 1,
+     "extent": [
+      -13.2703,
+      56.8452,
+      -7.2796,
+      60.1505
+     ],
+     "siteSources": [
+      {
+       "layer": "prot_oabm_fish_poly",
+       "field": "site_name"
+      }
+     ],
+     "keyLayer": "gems_fish_poly",
+     "keyMatched": false,
+     "filters": []
+    },
+    {
+     "id": "prot_fish_points",
+     "title": "Fish - point",
+     "description": "Point records of fish protected in offshore Scottish MPAs and Other Effective Area-Based Conservation Measures",
+     "metadata": "https://hub.jncc.gov.uk/assets/b24b838a-43cb-4b84-a384-49ef43419c63",
+     "download": null,
+     "visible": false,
+     "opacity": 1,
+     "extent": [
+      -14.7289,
+      55.8483,
+      -0.6976,
+      59.87
+     ],
+     "siteSources": [
+      {
+       "layer": "prot_fish_points",
+       "field": "site_name"
+      }
+     ],
+     "keyLayer": "gems_fish_point",
+     "keyMatched": false,
+     "filters": []
+    },
+    {
+     "id": "hp_seasonalcomp",
+     "title": "Harbour porpoise seasonality",
+     "description": "This layer shows the seasonal areas for the harbour porpoise Special Areas of Conservation (SACs).The seasonal polygons for each site reflect the areas and seasons during which harbour porpoise densities are persistently higher. These seasons are relevant with regards to management of human activity.",
+     "metadata": "https://hub.jncc.gov.uk/assets/6d383377-0c95-4338-ad33-91598fce59c8",
+     "download": "https://hub.jncc.gov.uk/assets/6d383377-0c95-4338-ad33-91598fce59c8",
+     "visible": false,
+     "opacity": 1,
+     "extent": [
+      -5.763,
+      50.2431,
+      3.2036,
+      55.4814
+     ],
+     "siteSources": [
+      {
+       "layer": "hp_seasonalcomp",
+       "field": "sitename"
+      }
+     ],
+     "keyLayer": "hp_seasonalcomp",
+     "keyMatched": false,
+     "filters": []
+    }
+   ]
+  },
+  {
+   "title": "Habitats protected offshore",
+   "layers": [
+    {
+     "id": "annexi_polygons_ssmblg",
+     "title": "Annex I Submarine structures made by leaking gas - polygon",
+     "description": "Potential submarine structures made by leaking gases that are protected in offshore Special Areas of Conservations",
+     "metadata": "https://hub.jncc.gov.uk/assets/b47ebc16-7b74-4a69-bd4b-7e29c0584d59",
+     "download": "http://data.jncc.gov.uk/data/b47ebc16-7b74-4a69-bd4b-7e29c0584d59/C20180405-SubmarineStructures-v3-2-OpenData.zip",
+     "visible": false,
+     "opacity": 1,
+     "extent": [
+      -6,
+      53,
+      2,
+      60
+     ],
+     "siteSources": [
+      {
+       "layer": "annexi_polygons_ssmblg",
+       "field": "site_name"
+      }
+     ],
+     "keyLayer": "annexi_polygons_ssmblg",
+     "keyMatched": false,
+     "filters": []
+    },
+    {
+     "id": "annexi_points_ssmblg",
+     "title": "Annex I Submarine structures made by leaking gas - point",
+     "description": "Potential submarine structures made by leaking gases that are protected in offshore Special Areas of Conservations",
+     "metadata": "https://hub.jncc.gov.uk/assets/b47ebc16-7b74-4a69-bd4b-7e29c0584d59",
+     "download": "http://data.jncc.gov.uk/data/b47ebc16-7b74-4a69-bd4b-7e29c0584d59/C20180405-SubmarineStructures-v3-2-OpenData.zip",
+     "visible": false,
+     "opacity": 1,
+     "extent": [
+      -6,
+      53,
+      2,
+      60
+     ],
+     "siteSources": [
+      {
+       "layer": "annexi_points_ssmblg",
+       "field": "site_name"
+      }
+     ],
+     "keyLayer": "annexi_points_ssmblg",
+     "keyMatched": false,
+     "filters": []
+    },
+    {
+     "id": "annexi_polygons_sandbanks",
+     "title": "Annex I Sandbanks which are slightly covered by seawater all of the time - polygon",
+     "description": "High confidence and potential mapped extents of Annex I habitatsandbanks which are slightly covered by seawater all of the time protected in offshore Special Areas of Conservation",
+     "metadata": "https://hub.jncc.gov.uk/assets/c80ad259-f346-4afc-b5ec-2a0b94e8ff6e",
+     "download": "https://hub.jncc.gov.uk/assets/c80ad259-f346-4afc-b5ec-2a0b94e8ff6ee1c-8f8b-fd4f07ce3c8e-R20170123-Sandbanks-v2-WGS84-repack.zip",
+     "visible": false,
+     "opacity": 1,
+     "extent": [
+      0.5146,
+      50.5483,
+      3.2498,
+      55.4971
+     ],
+     "siteSources": [
+      {
+       "layer": "annexi_polygons_sandbanks",
+       "field": "site_name"
+      }
+     ],
+     "keyLayer": "annexi_polygons_sandbanks",
+     "keyMatched": false,
+     "filters": []
+    },
+    {
+     "id": "annexi_points_reefs",
+     "title": "Annex I Reefs - point",
+     "description": "Annex I reefs protected in offshore Special Areas of Conservation - point data",
+     "metadata": "https://hub.jncc.gov.uk/assets/640d5e00-babb-4ecb-a0cd-64b02d85c854",
+     "download": "https://hub.jncc.gov.uk/assets/640d5e00-babb-4ecb-a0cd-64b02d85c854",
+     "visible": false,
+     "opacity": 1,
+     "extent": [
+      -20,
+      49,
+      4,
+      61
+     ],
+     "siteSources": [
+      {
+       "layer": "annexi_points_reefs",
+       "field": "site_name"
+      }
+     ],
+     "keyLayer": "annexi_points_reefs",
+     "keyMatched": false,
+     "filters": []
+    },
+    {
+     "id": "annexi_polygons_reefs",
+     "title": "Annex I Reefs - polygon",
+     "description": "Annex I reefs protected in offshore Special Areas of Conservation - polygon data",
+     "metadata": "https://hub.jncc.gov.uk/assets/dfc01272-7ea5-41ea-ac04-c89eb848a768",
+     "download": "https://hub.jncc.gov.uk/assets/dfc01272-7ea5-41ea-ac04-c89eb848a768",
+     "visible": false,
+     "opacity": 1,
+     "extent": [
+      -19.25,
+      50.1006,
+      2.2761,
+      60.8053
+     ],
+     "siteSources": [
+      {
+       "layer": "annexi_polygons_reefs",
+       "field": "site_name"
+      }
+     ],
+     "keyLayer": "annexi_polygons_reefs",
+     "keyMatched": false,
+     "filters": [
+      {
+       "attribute": "subtype",
+       "label": "Type",
+       "match": "equals",
+       "options": [
+        "Bedrock",
+        "Bedrock and Stony",
+        "Bedrock and/or Stony",
+        "Bedrock, Stony and Biogenic",
+        "Biogenic",
+        "Stony",
+        "Stony and Biogenic"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "pmf_seamount_com_points",
+     "title": "Seamount communities",
+     "description": "Point records of the Priority Marine Feature (PMF) 'seamount communities' protected in offshore MPAs and Other Effective Area-Based Conservation Measures in Scottish waters. PMFs are habitats and species considered to be of conservation importance in Scotland's seas. They include many features which are characteristic of the Scottish marine environment",
+     "metadata": "https://hub.jncc.gov.uk/assets/5295bcbf-6d5b-4948-b9a7-c8a73372f2a2",
+     "download": null,
+     "visible": false,
+     "opacity": 1,
+     "extent": [
+      -11.173,
+      56.3641,
+      -9.5256,
+      59.4981
+     ],
+     "siteSources": [
+      {
+       "layer": "pmf_seamount_com_points",
+       "field": "nc_mpa"
+      }
+     ],
+     "keyLayer": "pmf_seamount_com_points",
+     "keyMatched": false,
+     "filters": []
+    },
+    {
+     "id": "annexi_lines_reefs",
+     "title": "Annex I Reefs - line",
+     "description": "Annex I reefs protected in offshore Special Areas of Conservation - line data",
+     "metadata": "https://hub.jncc.gov.uk/assets/640d5e00-babb-4ecb-a0cd-64b02d85c854",
+     "download": "https://hub.jncc.gov.uk/assets/640d5e00-babb-4ecb-a0cd-64b02d85c854",
+     "visible": false,
+     "opacity": 1,
+     "extent": [
+      0.6324,
+      52.6928,
+      2.3449,
+      53.5632
+     ],
+     "siteSources": [
+      {
+       "layer": "annexi_lines_reefs",
+       "field": "site_name"
+      }
+     ],
+     "keyLayer": "annexi_lines_reefs",
+     "keyMatched": false,
+     "filters": []
+    },
+    {
+     "id": "survey_pmf_line_sandgrav",
+     "title": "Offshore subtidal sands and gravels - line",
+     "description": "Line records of sand and gravel Priority Marine Features (PMFs) protected in offshore Nature Conservation MPAs and Other Effective Area-Based Conservation Measures in Scottish waters. PMFs are habitats and species considered to be of conservation importance in Scotland's seas. They include many features which are characteristic of the Scottish marine environment",
+     "metadata": "https://hub.jncc.gov.uk/assets/5295bcbf-6d5b-4948-b9a7-c8a73372f2a2",
+     "download": null,
+     "visible": false,
+     "opacity": 1,
+     "extent": [
+      -9.6385,
+      58.2632,
+      -8.7072,
+      58.6159
+     ],
+     "siteSources": [
+      {
+       "layer": "survey_pmf_line_sandgrav",
+       "field": "nc_mpa"
+      }
+     ],
+     "keyLayer": "survey_pmf_line_sandgrav",
+     "keyMatched": false,
+     "filters": []
+    },
+    {
+     "id": "prot_sandgrav_points",
+     "title": "Offshore subtidal sands and gravels - point",
+     "description": "Point records of sand and gravel Priority Marine Features (PMFs) protected in offshore Nature Conservation MPAs and Other Effective Area-Based Conservation Measures in Scottish waters. PMFs are habitats and species considered to be of conservation importance in Scotland's seas. They include many features which are characteristic of the Scottish marine environment",
+     "metadata": "https://hub.jncc.gov.uk/assets/5295bcbf-6d5b-4948-b9a7-c8a73372f2a2",
+     "download": null,
+     "visible": false,
+     "opacity": 1,
+     "extent": [
+      -13.8657,
+      55.9861,
+      0.1248,
+      62.2907
+     ],
+     "siteSources": [
+      {
+       "layer": "prot_sandgrav_points",
+       "field": "nc_mpa"
+      }
+     ],
+     "keyLayer": "prot_sandgrav_points",
+     "keyMatched": false,
+     "filters": []
+    },
+    {
+     "id": "pmf_poly",
+     "title": "Mud habitats – polygon",
+     "description": "Priority Marine Feature (PMF) polygons protected in offshore MPAs. PMFs are habitats and species considered to be of conservation importance in Scotland’s Seas.",
+     "metadata": "https://hub.jncc.gov.uk/assets/90b004a3-b260-4fba-b634-092a8f2e4c67",
+     "download": null,
+     "visible": false,
+     "opacity": 1,
+     "extent": [
+      0.8642,
+      56.9053,
+      1.6217,
+      57.5083
+     ],
+     "siteSources": [
+      {
+       "layer": "pmf_poly",
+       "field": "site_name"
+      }
+     ],
+     "keyLayer": "survey_pmf_poly",
+     "keyMatched": false,
+     "filters": []
+    },
+    {
+     "id": "pmf_mud_habitats",
+     "title": "Mud habitats - point",
+     "description": "Point records of mud Priority Marine Features (PMFs) protected in offshore Nature Conservation MPAs and Other Effective Area-Based Conservation Measures in Scottish waters. PMFs are habitats and species considered to be of conservation importance in Scotland's seas. They include many features which are characteristic of the Scottish marine environment",
+     "metadata": "https://hub.jncc.gov.uk/assets/5295bcbf-6d5b-4948-b9a7-c8a73372f2a2",
+     "download": null,
+     "visible": false,
+     "opacity": 1,
+     "extent": [
+      -16.595,
+      56.3893,
+      1.5903,
+      63.7732
+     ],
+     "siteSources": [
+      {
+       "layer": "pmf_mud_habitats",
+       "field": "nc_mpa"
+      }
+     ],
+     "keyLayer": "pmf_mud_habitats",
+     "keyMatched": false,
+     "filters": []
+    },
+    {
+     "id": "survey_pmf_line_muds",
+     "title": "Mud habitats - line",
+     "description": "Line records of mud Priority Marine Features (PMFs) protected in offshore Nature Conservation MPAs and Other Effective Area-Based Conservation Measures in Scottish waters. PMFs are habitats and species considered to be of conservation importance in Scotland's seas. They include many features which are characteristic of the Scottish marine environment",
+     "metadata": "https://hub.jncc.gov.uk/assets/5295bcbf-6d5b-4948-b9a7-c8a73372f2a2",
+     "download": null,
+     "visible": false,
+     "opacity": 1,
+     "extent": [
+      -9.6385,
+      58.264,
+      -8.9114,
+      58.5008
+     ],
+     "siteSources": [
+      {
+       "layer": "survey_pmf_line_muds",
+       "field": "nc_mpa"
+      }
+     ],
+     "keyLayer": "survey_pmf_line_muds",
+     "keyMatched": false,
+     "filters": []
+    },
+    {
+     "id": "prot_dssa",
+     "title": "Deep sea sponge aggregations",
+     "description": "Point records of the Priority Marine Feature (PMF) 'deep sea sponge aggregations' protected in offshore Nature Conservation MPAs and Other Effective Area-Based Conservation Measures in Scottish waters. PMFs are habitats and species considered to be of conservation importance in Scotland's seas. They include many features which are characteristic of the Scottish marine environment",
+     "metadata": "https://hub.jncc.gov.uk/assets/5295bcbf-6d5b-4948-b9a7-c8a73372f2a2",
+     "download": null,
+     "visible": false,
+     "opacity": 1,
+     "extent": [
+      -16.4661,
+      58.1718,
+      -0.1142,
+      62.3702
+     ],
+     "siteSources": [
+      {
+       "layer": "prot_dssa",
+       "field": "nc_mpa"
+      }
+     ],
+     "keyLayer": "prot_dssa",
+     "keyMatched": false,
+     "filters": []
+    },
+    {
+     "id": "prot_coral_garden_points",
+     "title": "Coral habitats",
+     "description": "Point records of the Priority Marine Features (PMF) 'coral gardens' and 'cold water coral reefs' protected in offshore Nature Conservation MPAs and Other Effective Area-Based Conservation Measures in Scottish waters. PMFs are habitats and species considered to be of conservation importance in Scotland's seas. They include many features which are characteristic of the Scottish marine environment",
+     "metadata": "https://hub.jncc.gov.uk/assets/5295bcbf-6d5b-4948-b9a7-c8a73372f2a2",
+     "download": null,
+     "visible": false,
+     "opacity": 1,
+     "extent": [
+      -18.8124,
+      57.0019,
+      -7.3333,
+      59.65
+     ],
+     "siteSources": [
+      {
+       "layer": "prot_coral_garden_points",
+       "field": "nc_mpa"
+      }
+     ],
+     "keyLayer": "prot_coral_garden_points",
+     "keyMatched": false,
+     "filters": [
+      {
+       "attribute": "subtype",
+       "label": "Type",
+       "match": "equals",
+       "options": [
+        "Black coral garden",
+        "Coral gardens",
+        "Cup coral garden",
+        "Gorgonian coral garden",
+        "Lace coral garden",
+        "Soft-bottom bamboo coral garden"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "mcz_foci_poly",
+     "title": "Feature of Conservation Importance - polygon",
+     "description": "Polygon records of Features of Conservation Importance (FOCI) protected in offshore Marine Conservation Zones.",
+     "metadata": "https://hub.jncc.gov.uk/assets/464c73d5-e99a-401c-8cc2-68d16dc3a58f",
+     "download": null,
+     "visible": false,
+     "opacity": 1,
+     "extent": [
+      -9.6606,
+      48.4718,
+      -3.4003,
+      54.4639
+     ],
+     "siteSources": [
+      {
+       "layer": "mcz_foci_poly",
+       "field": "mpa"
+      }
+     ],
+     "keyLayer": "mcz_foci_poly",
+     "keyMatched": false,
+     "filters": []
+    },
+    {
+     "id": "mcz_foci_points",
+     "title": "Feature of Conservation Importance - point",
+     "description": "Point records of Features of Conservation Importance (FOCI) protected in offshore Marine Conservation Zones",
+     "metadata": "https://hub.jncc.gov.uk/assets/464c73d5-e99a-401c-8cc2-68d16dc3a58f",
+     "download": null,
+     "visible": false,
+     "opacity": 1,
+     "extent": [
+      -9.7333,
+      48.4333,
+      -1.0172,
+      55.5992
+     ],
+     "siteSources": [
+      {
+       "layer": "mcz_foci_points",
+       "field": "mpa"
+      }
+     ],
+     "keyLayer": "mcz_foci_points",
+     "keyMatched": false,
+     "filters": []
+    },
+    {
+     "id": "survey_foci_line",
+     "title": "Feature of Conservation Importance - line",
+     "description": "Line records of Features of Conservation Importance (FOCI) protected in offshore Marine Conservation Zones.",
+     "metadata": "https://hub.jncc.gov.uk/assets/464c73d5-e99a-401c-8cc2-68d16dc3a58f",
+     "download": null,
+     "visible": false,
+     "opacity": 1,
+     "extent": [
+      -9.8003,
+      48.4292,
+      -9.647,
+      48.48
+     ],
+     "siteSources": [
+      {
+       "layer": "survey_foci_line",
+       "field": "mpa"
+      }
+     ],
+     "keyLayer": "mcz_foci_line",
+     "keyMatched": false,
+     "filters": []
+    },
+    {
+     "id": "bsh_polygons",
+     "title": "Broad-scale habitats - polygon",
+     "description": "Broad-scale habitats are groups of habitats with shared ecological requirements which capture the coarse biological and physical diversity of the seabed. This polygon layer shows broad-scale habitats protected in offshore Marine Conservation Zones or present in offshore Special Areas of Conservation",
+     "metadata": "https://hub.jncc.gov.uk/assets/eb19497a-5b36-480d-8b46-23b8318e007a",
+     "download": null,
+     "visible": false,
+     "opacity": 1,
+     "extent": [
+      -10,
+      48,
+      3.2499,
+      56.6108
+     ],
+     "siteSources": [
+      {
+       "layer": "bsh_polygons",
+       "field": "mpa"
+      }
+     ],
+     "keyLayer": "bsh_combined_poly",
+     "keyMatched": false,
+     "filters": []
+    },
+    {
+     "id": "mcz_bsh_point",
+     "title": "Broad-scale habitats - point",
+     "description": "Broad-scale habitats are groups of habitats with shared ecological requirements which capture the coarse biological and physical diversity of the seabed. This point layer shows broad-scale habitats protected in offshore Marine Conservation Zones or present in offshore Special Areas of Conservation",
+     "metadata": "https://hub.jncc.gov.uk/assets/eb19497a-5b36-480d-8b46-23b8318e007a",
+     "download": null,
+     "visible": false,
+     "opacity": 1,
+     "extent": [
+      -9.7835,
+      48.2654,
+      3.0694,
+      56.61
+     ],
+     "siteSources": [
+      {
+       "layer": "mcz_bsh_point",
+       "field": "mpa"
+      }
+     ],
+     "keyLayer": "mcz_bsh_point",
+     "keyMatched": false,
+     "filters": []
+    },
+    {
+     "id": "mcz_bsh_line",
+     "title": "Broad-scale habitats - line",
+     "description": "Broad-scale habitats are groups of habitats with shared ecological requirements which capture the coarse biological and physical diversity of the seabed. This layer shows line records for broad-scale habitats protected in offshore Marine Conservation Zones",
+     "metadata": "https://hub.jncc.gov.uk/assets/eb19497a-5b36-480d-8b46-23b8318e007a",
+     "download": null,
+     "visible": false,
+     "opacity": 1,
+     "extent": [
+      -8.351,
+      49.8013,
+      -0.736,
+      55.7915
+     ],
+     "siteSources": [
+      {
+       "layer": "mcz_bsh_line",
+       "field": "mpa"
+      }
+     ],
+     "keyLayer": "mcz_bsh_line",
+     "keyMatched": false,
+     "filters": []
+    }
+   ]
+  },
+  {
+   "title": "Ecological process features protected offshore",
+   "layers": [
+    {
+     "id": "prot_lsf",
+     "title": "Large scale features",
+     "description": "Large scale ecological process features of functional significance protected in offshore MPAs in Scottish waters",
+     "metadata": "https://hub.jncc.gov.uk/assets/f0b6274c-9646-43ce-a8dd-1437812334db",
+     "download": null,
+     "visible": false,
+     "opacity": 1,
+     "extent": [
+      -11.4301,
+      56.075,
+      0.9616,
+      62.9196
+     ],
+     "siteSources": [
+      {
+       "layer": "prot_lsf",
+       "field": "site_name"
+      }
+     ],
+     "keyLayer": "gems_lsf_poly",
+     "keyMatched": false,
+     "filters": []
+    }
+   ]
+  },
+  {
+   "title": "Geodiversity features protected offshore",
+   "layers": [
+    {
+     "id": "keygeodivareas_xncmpa",
+     "title": "Key geodiversity areas",
+     "description": "Key geodiversity areas identified in Scottish waters that fully or partially overlap with Scottish MPAs designated for geodiversity features",
+     "metadata": "https://hub.jncc.gov.uk/assets/cb3fd117-e412-4f05-a83c-de18b946f8d3",
+     "download": null,
+     "visible": false,
+     "opacity": 1,
+     "extent": [
+      -21.1077,
+      56.0899,
+      1.6873,
+      63.9216
+     ],
+     "siteSources": [
+      {
+       "layer": "keygeodivareas_xncmpa",
+       "field": "site_name"
+      }
+     ],
+     "keyLayer": "keygeodivareas_xncmpa",
+     "keyMatched": false,
+     "filters": []
+    },
+    {
+     "id": "gems_geodiversity_poly",
+     "title": "Geodiversity features – polygon",
+     "description": "Polygon records of geodiversity features protected features in offshore Scottish MPAs",
+     "metadata": "https://hub.jncc.gov.uk/assets/e4a65fec-c4a8-4cf1-be6f-5dec2cbb980f",
+     "download": null,
+     "visible": false,
+     "opacity": 1,
+     "extent": [
+      -19,
+      54,
+      3,
+      63
+     ],
+     "siteSources": [
+      {
+       "layer": "gems_geodiversity_poly",
+       "field": "site_name"
+      }
+     ],
+     "keyLayer": "gems_geodiversity_poly",
+     "keyMatched": false,
+     "filters": []
+    },
+    {
+     "id": "gems_geodiversity_line",
+     "title": "Geodiversity features - line",
+     "description": "Line records of protected geodiversity features in offshore Scottish MPAs",
+     "metadata": "https://hub.jncc.gov.uk/assets/e4a65fec-c4a8-4cf1-be6f-5dec2cbb980f",
+     "download": null,
+     "visible": false,
+     "opacity": 1,
+     "extent": [
+      -19,
+      56,
+      -5,
+      60.5
+     ],
+     "siteSources": [
+      {
+       "layer": "gems_geodiversity_line",
+       "field": "site_name"
+      }
+     ],
+     "keyLayer": "gems_geodiversity_line",
+     "keyMatched": false,
+     "filters": []
+    },
+    {
+     "id": "marinepf_mcz_poly",
+     "title": "Marine process features",
+     "description": "Marine process features protected in offshore Marine Conservation Zones",
+     "metadata": null,
+     "download": null,
+     "visible": false,
+     "opacity": 1,
+     "extent": [
+      -9.336,
+      48.5484,
+      -8.1927,
+      49.3979
+     ],
+     "siteSources": [
+      {
+       "layer": "marinepf_mcz_poly",
+       "field": "mpa"
+      }
+     ],
+     "keyLayer": "marinepf_mcz_poly",
+     "keyMatched": false,
+     "filters": []
+    },
+    {
+     "id": "glacialpf_mcz_poly",
+     "title": "Glacial process features",
+     "description": "Glacial process features protected in offshore Marine Conservation Zones",
+     "metadata": null,
+     "download": null,
+     "visible": false,
+     "opacity": 1,
+     "extent": [
+      -9.3869,
+      48.5211,
+      0.8793,
+      53.7387
+     ],
+     "siteSources": [
+      {
+       "layer": "glacialpf_mcz_poly",
+       "field": "mpa"
+      }
+     ],
+     "keyLayer": "glacialpf_mcz_poly",
+     "keyMatched": false,
+     "filters": []
+    },
+    {
+     "id": "geolpf_mcz_poly",
+     "title": "Geological process features",
+     "description": "Geological process features protected in offshore Marine Conservation Zones",
+     "metadata": null,
+     "download": null,
+     "visible": false,
+     "opacity": 1,
+     "extent": [
+      -8.2,
+      50.0765,
+      0.8284,
+      55.9569
+     ],
+     "siteSources": [
+      {
+       "layer": "geolpf_mcz_poly",
+       "field": "mpa"
+      }
+     ],
+     "keyLayer": "geolpf_mcz_poly",
+     "keyMatched": false,
+     "filters": []
+    }
+   ]
+  },
+  {
+   "title": "MPA management measures offshore",
+   "layers": [
+    {
+     "id": "scot_fish_measures_restrictions",
+     "title": "Scottish Fishery Restrictions",
+     "description": "Fishery restrictions prohibiting specific fishing activities to protect habitats and species in Scottish offshore MPAs.",
+     "metadata": "https://hub.jncc.gov.uk/assets/77ca1b8a-104e-483f-a118-88f037c114e8",
+     "download": "https://hub.jncc.gov.uk/assets/77ca1b8a-104e-483f-a118-88f037c114e8",
+     "visible": false,
+     "opacity": 1,
+     "extent": [
+      -19.25,
+      56.0316,
+      1.8479,
+      63.8871
+     ],
+     "siteSources": [
+      {
+       "layer": "scot_fish_meas",
+       "field": "mpa"
+      },
+      {
+       "layer": "scot_fish_restrictions",
+       "field": "mpa_site"
+      }
+     ],
+     "keyLayer": "scot_fish_measures_restrictions",
+     "keyMatched": false,
+     "filters": []
+    },
+    {
+     "id": "byelaws",
+     "title": "Marine Conservation Byelaws - England",
+     "description": "Byelaws prohibiting specific fishing activities to protect habitats and species in English offshore (or joint inshore-offshore) MPAs. These measures are made by the Marine Management Organisation (MMO).",
+     "metadata": "https://www.gov.uk/guidance/marine-conservation-byelaws#current-mmo-byelaws",
+     "download": "https://www.gov.uk/guidance/marine-conservation-byelaws#current-mmo-byelaws",
+     "visible": false,
+     "opacity": 1,
+     "extent": [
+      -9.8068,
+      48.1667,
+      3.2503,
+      55.7767
+     ],
+     "siteSources": [
+      {
+       "layer": "byelaws",
+       "field": "mpa"
+      }
+     ],
+     "keyLayer": "byelaws",
+     "keyMatched": false,
+     "filters": []
+    }
+   ]
+  },
+  {
+   "title": "Administrative areas",
+   "layers": [
+    {
+     "id": "osparregions_full",
+     "title": "OSPAR regions",
+     "description": "Regions of the North-East Atlantic as defined by the OSPAR Commission.",
+     "metadata": "https://odims.ospar.org/layers/geonode:ospar_regions_2017_01_002/metadata_detail",
+     "download": "https://odims.ospar.org/layers/geonode:ospar_regions_2017_01_002",
+     "visible": false,
+     "opacity": 0.7,
+     "extent": [
+      -44.6752,
+      35.0518,
+      51.4761,
+      89.0201
+     ],
+     "siteSources": [],
+     "keyLayer": "osparregions_full",
+     "keyMatched": false,
+     "filters": []
+    },
+    {
+     "id": "cp2regions",
+     "title": "Charting Progress 2 biogeographic regions",
+     "description": "These regions were defined for Charting Progress 2 reporting. The reporting regions shown here have been extended to cover the updated extent of the UK Continental Shelf area and are therefore unofficial.",
+     "metadata": "https://hub.jncc.gov.uk/assets/3e3754f6-5b2f-419b-8157-08f603f0278e",
+     "download": "https://hub.jncc.gov.uk/assets/86a761a7-8564-4c22-9ddb-ee1d0aa50003",
+     "visible": false,
+     "opacity": 0.7,
+     "extent": [
+      -25.1354,
+      47.4354,
+      3.3986,
+      63.8871
+     ],
+     "siteSources": [],
+     "keyLayer": "cp2regions",
+     "keyMatched": false,
+     "filters": []
+    },
+    {
+     "id": "crowndep_countrywaters",
+     "title": "Crown Dependency waters",
+     "description": "Displays the limits of Crown Dependency waters, including the Isle of Man, Jersey, Guernsey, Alderney and Sark. Data originate from the UKHO but JNCC have edited these in the process of constructing this layer. These limits are therefore illustrative and unofficial.",
+     "metadata": "https://hub.jncc.gov.uk/assets/1d29cfda-fef4-48c1-a847-d3f228b9befa",
+     "download": "https://data.admiralty.co.uk/portal/apps/sites/#/marine-data-portal/items?tags=law%20of%20the%20sea",
+     "visible": false,
+     "opacity": 1,
+     "extent": [
+      -25.1354,
+      47.4354,
+      3.3985,
+      63.8871
+     ],
+     "siteSources": [],
+     "keyLayer": "crowndep_countrywaters",
+     "keyMatched": false,
+     "filters": []
+    },
+    {
+     "id": "uk_countrywaters",
+     "title": "UK country waters",
+     "description": "Displays the limits of country waters within the UK. Data originate from the UKHO but JNCC have edited these in the process of constructing this layer. These limits are therefore illustrative and unofficial.",
+     "metadata": "https://hub.jncc.gov.uk/assets/1d29cfda-fef4-48c1-a847-d3f228b9befa",
+     "download": "https://data.admiralty.co.uk/portal/apps/sites/#/marine-data-portal/items?tags=law%20of%20the%20sea",
+     "visible": false,
+     "opacity": 1,
+     "extent": [
+      -25.1354,
+      47.4354,
+      3.3985,
+      63.8871
+     ],
+     "siteSources": [],
+     "keyLayer": "uk_countrywaters",
+     "keyMatched": false,
+     "filters": []
+    },
+    {
+     "id": "eez",
+     "title": "UK Exclusive Economic Zone (EEZ)",
+     "description": "This layer shows the limits of the UK Exclusive Economic Zone (EEZ), which extends up to 200 nautical miles from shore (or 'baselines'). Data were sourced from the United Kingdom Hydrographic Office.",
+     "metadata": "https://data.admiralty.co.uk/portal/apps/sites/#/marine-data-portal/items?tags=law%20of%20the%20sea",
+     "download": "https://data.admiralty.co.uk/portal/apps/sites/#/marine-data-portal/items?tags=law%20of%20the%20sea",
+     "visible": false,
+     "opacity": 1,
+     "extent": [
+      -14.8929,
+      47.4354,
+      3.3985,
+      63.8871
+     ],
+     "siteSources": [],
+     "keyLayer": "eez",
+     "keyMatched": false,
+     "filters": []
+    },
+    {
+     "id": "ukcs",
+     "title": "UK Continental Shelf and EEZ",
+     "description": "This layer shows the limits of the UK Continental Shelf and Exclusive Economic Zone. Data were sourced from the United Kingdom Hydrographic Office.",
+     "metadata": "https://data.admiralty.co.uk/portal/apps/sites/#/marine-data-portal/items?tags=law%20of%20the%20sea",
+     "download": "https://data.admiralty.co.uk/portal/apps/sites/#/marine-data-portal/items?tags=law%20of%20the%20sea",
+     "visible": true,
+     "opacity": 1,
+     "extent": [
+      -25.1354,
+      47.4354,
+      3.3985,
+      63.8871
+     ],
+     "siteSources": [],
+     "keyLayer": "ukcs",
+     "keyMatched": false,
+     "filters": []
+    },
+    {
+     "id": "ukts",
+     "title": "UK Territorial Sea limit",
+     "description": "This layer shows the limits of the UK Territorial Sea (12 nautical miles from shore, or 'baselines'). Data were sourced from the United Kingdom Hydrographic Office.",
+     "metadata": "https://data.admiralty.co.uk/portal/apps/sites/#/marine-data-portal/items?tags=law%20of%20the%20sea",
+     "download": "https://data.admiralty.co.uk/portal/apps/sites/#/marine-data-portal/items?tags=law%20of%20the%20sea",
+     "visible": true,
+     "opacity": 1,
+     "extent": [
+      -14.0594,
+      49.6621,
+      2.135,
+      61.0602
+     ],
+     "siteSources": [],
+     "keyLayer": "ukts",
+     "keyMatched": false,
+     "filters": []
+    }
+   ]
+  }
+ ]
+}
